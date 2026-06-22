@@ -1,0 +1,68 @@
+name: guardianx
+description: "GuardianX — Women Safety App (Flutter Frontend, UI-only demo)"
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.2.1
+  cupertino_icons: ^1.0.8
+  
+
+  # Firebase
+  firebase_core: ^3.15.2
+  firebase_auth: ^5.6.2
+  cloud_firestore: ^5.6.11
+  firebase_storage: ^12.4.9
+  firebase_messaging: ^15.2.9
+
+  # Voice SOS
+  speech_to_text: ^7.1.0
+
+  # Location
+  geolocator: ^13.0.2
+  geocoding: ^3.0.0
+
+  # Camera & Recording
+  camera: ^0.11.0+2
+
+  # Maps
+  google_maps_flutter: ^2.10.0
+
+  # Permissions
+  permission_handler: ^11.3.1
+
+  # Notifications
+  flutter_local_notifications: ^19.3.0
+
+  # State Management
+  provider: ^6.1.2
+
+  # Utilities
+  intl: ^0.20.2
+
+  # UI
+  glassmorphism: ^3.0.0
+  lottie: ^3.3.1       # Poppins typography
+  record: ^6.2.1
+  path_provider: ^2.1.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+
+# Optional upgrades for a production build (not required to run this demo):
+#   google_maps_flutter: ^2.6.1   -> replace the CustomPainter map placeholders
+#                                     in journey_screen.dart / live_tracking_screen.dart
+#                                     with a real GoogleMap widget + API key.
+#   speech_to_text: ^6.6.0        -> wire real voice recognition into voice_sos_screen.dart
+#   geolocator / firebase deps    -> real location + backend integration
+

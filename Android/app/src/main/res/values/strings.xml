@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- App Name -->
+    <string name="app_name">GuardianX</string>
+
+    <!-- Accessibility Service Description -->
+    <string name="accessibility_service_description">
+        GuardianX Volume SOS Accessibility Service
+    </string>
+
+</resources>
